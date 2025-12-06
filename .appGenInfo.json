@@ -1,0 +1,33 @@
+{
+  "generationParameters": {
+    "generationDate": "Fri Dec 05 2025 06:58:00 GMT+0000 (Coordinated Universal Time)",
+    "generatorPlatform": "SAP Business Application Studio",
+    "serviceType": "OData URL",
+    "metadataFilename": "",
+    "serviceUrl": "https://services.odata.org/V3/(S(nb0ajb3rhh54xg54zt0fz3cv))/OData/OData.svc/",
+    "appName": "persondetails",
+    "appTitle": "Person Details",
+    "appDescription": "An SAP Fiori application.",
+    "appNamespace": "com.siva",
+    "ui5Theme": "sap_horizon",
+    "ui5Version": "1.143.0",
+    "enableCodeAssist": false,
+    "enableEslint": false,
+    "enableTypeScript": false,
+    "showMockDataInfo": true,
+    "generatorVersion": "1.19.6",
+    "template": "List Report Page V2",
+    "generatorName": "SAP Fiori Application Generator",
+    "entityRelatedConfig": [
+      {
+        "type": "Main Entity",
+        "value": "PersonDetails"
+      },
+      {
+        "type": "Navigation Entity",
+        "value": "Person"
+      }
+    ],
+    "launchText": "To launch the generated application, run the following from the generated application root folder:\n\n```\n    npm start\n```"
+  }
+}
